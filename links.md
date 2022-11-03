@@ -18,5 +18,6 @@ Distributing AWS credentials to workers using Dask:
 more links
 
 * https://github.com/pangeo-data/cmr
+* https://github.com/yuvipanda/pangeo-forge-cmr
 * https://github.com/RaRe-Technologies/smart_openf-dataframe
 * https://medium.com/pangeo/intake-stac-nasa-4cd78d6246b7
