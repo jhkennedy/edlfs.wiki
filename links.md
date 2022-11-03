@@ -10,7 +10,7 @@ s3fs and credentials expiring:
 * https://github.com/aweber/aiobotocore-refreshable-credentials
 * https://github.com/boto/boto3/issues/443
 
-Dask ans distributing AWS credentials to workers:
+Distributing AWS credentials to workers using Dask:
 
 * https://github.com/nebari-dev/nebari/discussions/331
 * https://github.com/nebari-dev/nebari/issues/167
@@ -18,7 +18,5 @@ Dask ans distributing AWS credentials to workers:
 more links
 
 * https://github.com/pangeo-data/cmr
-* https://github.com/RaRe-Technologies/smart_open
-* https://stackoverflow.com/questions/71596999/why-does-dask-take-long-time-to-compute-regardless-of-the-size-of-dataframe
-* https://www.youtube.com/watch?v=VrCIEy2vino
+* https://github.com/RaRe-Technologies/smart_openf-dataframe
 * https://medium.com/pangeo/intake-stac-nasa-4cd78d6246b7
