@@ -1,5 +1,8 @@
 This page links to issues, articles or discussions relevant to accessing NASA data behind EDL. This project itself started from a thread in Pangeo: https://discourse.pangeo.io/t/cloud-computing-using-nasa-earthdata-with-earthdata-login
 
+Technical report from Patrick Quinn et al. on direct access: 
+* https://docs.google.com/document/d/18GyoMZj0I2HKAXwqyeziO0ISbOwHxo1TN4eAlR4mH3U/view
+
 s3fs and credentials expiring:
 
 * https://github.com/fsspec/s3fs/issues/632
